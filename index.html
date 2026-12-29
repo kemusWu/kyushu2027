@@ -1,0 +1,1092 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2027 Kyushu,Japan</title>
+
+    <link rel="stylesheet" href="all.css" />
+    <link rel="icon" type="image/png" href="img/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="img/icon.png">
+
+    <meta
+      property="og:description"
+      content="首遊九州，都還沒去就已經想去第二次了"
+    />
+    <meta property="og:image" content="img/meta.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+  </head>
+  <body>
+    <div class="main">
+      <div class="hero">
+        <img src="img/title.svg" alt="" />
+      </div>
+      <div class="flight-tabs" role="group" aria-label="選擇航班">
+        <button type="button" aria-controls="flight1" aria-pressed="true">
+          航班1
+        </button>
+        <button type="button" aria-controls="flight2" aria-pressed="false">
+          航班2
+        </button>
+        <button type="button" aria-controls="flight3" aria-pressed="false">
+          航班3
+        </button>
+      </div>
+      <!-- flight1 -->
+      <div class="flight" id="flight1">
+        <div class="flight_info">
+          <div class="date">12/29 虎航 IT720</div>
+          <div class="airport">
+            桃園T1 <span class="time">13:40 </span
+            ><span class="line"></span> 福岡
+            <span class="time">16:55</span>
+          </div>
+        </div>
+        <div class="flight_info">
+          <div class="date">01/05 虎航 IT721</div>
+          <div class="airport">
+            福岡 <span class="time">17:55 </span
+            ><span class="line"></span>桃園T1
+            <span class="time">19:35</span>
+          </div>
+        </div>
+      </div>
+      <!-- flight2 -->
+      <div class="flight" id="flight2" hidden>
+        <div class="flight_info">
+          <div class="date">12/30 中華航空 CI110</div>
+          <div class="airport">
+            桃園T2 <span class="time">06:50 </span
+            ><span class="line"></span> 福岡
+            <span class="time">10:00</span>
+          </div>
+        </div>
+        <div class="flight_info">
+          <div class="date">01/05 中華航空 CI117</div>
+          <div class="airport">
+            福岡 <span class="time">20:35 </span
+            ><span class="line"></span>桃園T2
+            <span class="time">22:20</span>
+          </div>
+        </div>
+      </div>
+      <!-- flight3 -->
+      <div class="flight" id="flight3" hidden>
+        <div class="flight_info">
+          <div class="date">12/30 中華航空 CI116</div>
+          <div class="airport">
+            桃園T2 <span class="time">16:25 </span
+            ><span class="line"></span> 福岡
+            <span class="time">19:35</span>
+          </div>
+        </div>
+        <div class="flight_info">
+          <div class="date">01/05 中華航空 CI117</div>
+          <div class="airport">
+            福岡 <span class="time">20:35 </span
+            ><span class="line"></span>桃園T2
+            <span class="time">22:20</span>
+          </div>
+        </div>
+      </div>
+      <!-- Day1 -->
+      <div class="day">
+        <div class="date">
+          <div class="text">
+            <p>DAY1 (Wed)</p>
+            <h3>12/30</h3>
+          </div>
+        </div>
+        <div class="schedule">
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>抵達福岡機場</h4>
+              <button
+                type="button"
+                class="airport-guide"
+                aria-haspopup="dialog"
+                aria-controls="airport-guide"
+              >
+                機場交通指南
+              </button>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/qm3tc84YzFcBGbF57"
+                  target="_blank"
+                  >Lalaport</a
+                >
+              </h4>
+              <p class="info">
+                <a
+                  class="text_link"
+                  href="img/locker.png"
+                  data-img="img/locker.png"
+                  >置物櫃</a
+                >
+              </p>
+              <div class="accordion-item">
+                <div class="accordion-title">樓層品牌</div>
+                <div class="accordion-content">
+                  <p>
+                    <span class="floor">1F</span>
+                    <br />3coins+plus / everyday home store(野口勇) / coen /
+                    niko and / Lowrys Farm / MUJI / 靴下屋 / 伊都きんぐ / 如水庵
+                    <br />
+                    <span class="floor">2F</span>
+                    <br />UNIQLO / GU / Loft / BEAUTY & YOUTH / New Balance /
+                    LUNA EARTH(平價飾品)
+                    <br />
+                    <span class="floor">3F</span>
+                    <br />アカチャン / Daiso / Abc Mart
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">午餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/tf8SKaTBxWbq1GHJA"
+                  target="_blank"
+                  >とんかつ知青 </a
+                >or
+                <a
+                  href="https://maps.app.goo.gl/AyeZQwnBNmEhBi6d8"
+                  target="_blank"
+                  >大吉寿司
+                </a>
+              </h4>
+              <p class="info">TABELOG 炸豬排百大名店</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>博多車站</h4>
+              <p class="info">取票：由布院 62595、大分 69249</p>
+              <div class="accordion-item">
+                <div class="accordion-title">車站裡の熱門小吃</div>
+                <div class="accordion-content">
+                  <ul>
+                    <li>治一郎：好吃布丁</li>
+                    <li>LeClerc：可麗露</li>
+                    <li>如水庵：水果大福</li>
+                    <li>Imonne Hakata いもんね：麻糬包Gelato</li>
+                    <li>努努雞：神奇冰炸雞（博多車站MING專櫃）</li>
+                    <li>MIGNON：熱賣小可頌</li>
+                    <li>MUTSUKA堂：不用排隊的明太子麵包</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <div class="accordion-title">一些伴手禮</div>
+                <div class="accordion-content">
+                  <p>[ 博多車站 ]</p>
+                  <ul class="pt-0">
+                    <li>PRESS BUTTER SAND 夾心餅乾：博多限定草莓口味</li>
+                    <li>茅乃舍</li>
+                  </ul>
+                  <p>[ 阪急百貨 B1 ]</p>
+                  <ul class="pt-0">
+                    <li>
+                      SUGAR BUTTER TREE
+                      砂糖樹：博多限定草莓口味(葡萄聽說很難吃不要買)
+                    </li>
+                    <li>島本：明太子醬</li>
+                    <li>AMANBERRY：草莓奶油夾心餅乾</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>博多逛街</h4>
+              <p class="info">AMU PLAZA、0101/KITTE、Yodobashi</p>
+              <div class="accordion-item">
+                <div class="accordion-title">AMU PLAZA•樓層</div>
+                <div class="accordion-content">
+                  <ul>
+                    <li>1-5F：HANDS</li>
+                    <li>3F：BEAMS</li>
+                    <li>4F：FREAK'S STORE、UR、ungrid、DANTON</li>
+                    <li>5F：Topologie、Disney、CITEN、THE NORTH FACE</li>
+                    <li>7F：OSHMAN'S(戶外用品)</li>
+                    <li>8F：Nintendo</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">晚餐</span>
+              <h4>
+                <span class="time">21:30</span>
+                <a
+                  href="https://maps.app.goo.gl/kHwhXXTPsxQGppVz7"
+                  target="_blank"
+                  >にく屋 肉いち 博多</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag hotel">宿</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/WRVzLZW4vHJuqw3y6"
+                  target="_blank"
+                  >FORZA 博多駅博多口</a
+                >
+              </h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Day2 -->
+      <div class="day">
+        <div class="date">
+          <div class="text">
+            <p>DAY2 (Thu)</p>
+            <h3>12/31</h3>
+          </div>
+        </div>
+        <div class="schedule">
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <span class="time">07:43</span>
+                特急由布號 —— 由布院
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">午餐</span>
+              <h4>
+                <a href="https://maps.app.goo.gl/Nx25P4kvRxcK1T916" target="_blank">由布まぶし心 金鱗湖本店</a></h4>
+              <p class="info">10:02抵達 / 10:30營業</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/BCmfm9faLHuWVBV5A"
+                  target="_blank"
+                  >金鱗湖 / 天祖神社水上鳥居</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/uZZrTXMy6fbsq9td9"
+                  target="_blank"
+                  >湯布院花卉村</a
+                >
+              </h4>
+              <p class="info">貓頭鷹之森、Snoopy茶屋、Miffy</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>湯之坪街道</h4>
+              <div class="accordion-item">
+                <div class="accordion-title">熱門小吃</div>
+                <div class="accordion-content">
+                  <ul>
+                    <li>鞠智：必點現做銅鑼燒</li>
+                    <li>telato：濃度1～5倍的抹茶gelato</li>
+                    <li>吉吾炸雞：柚子胡椒、原味炸雞多汁</li>
+                    <li>由布院 Milch：布丁、半熟起司蛋糕</li>
+                    <li>金賞可樂餅：多種口味現炸可樂餅</li>
+                    <li>椎茸倶楽部：巨大烤菇菇</li>
+                    <li>うっしっし：好吃烤和牛串</li>
+                    <li>B SPEAK：生乳捲</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/nefDRFq61WLM8Kif9"
+                  target="_blank"
+                  >COMICO ART MUSEUM</a
+                >
+              </h4>
+              <p class="info">最後入場時間 16:00</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">晚餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/W1qYsDSTs7rpZDQ76"
+                  target="_blank"
+                  >CARNE</a
+                >
+              </h4>
+              <p class="info">營業時間 17:30-22:00</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag hotel">宿</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/NEYtDyzzrZdtnbqv9"
+                  target="_blank"
+                  >山の翠</a
+                >
+              </h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Day3 -->
+      <div class="day">
+        <div class="date">
+          <div class="text">
+            <p>DAY3 (Fri)</p>
+            <h3>1/1</h3>
+          </div>
+        </div>
+        <div class="schedule">
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">早餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/wSV6hwPPrxRdvvdG7"
+                  target="_blank"
+                  >TABIMUSUBI</a
+                >
+              </h4>
+              <p class="info">08:00 營業</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <span class="time">10:05</span>
+                特急由布號 —— 大分
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <span class="time">11:00</span>
+                <a
+                  href="https://maps.app.goo.gl/PKD7Hb2i8dNhD23H7"
+                  target="_blank"
+                  >Budget租車 大分站前店</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/JXJ6wXNvLgU1vawr9"
+                  target="_blank"
+                  >世界之塔</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">午餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/2HwwrwxyB7grxaqe9"
+                  target="_blank"
+                  >別府冷麵 六盛</a
+                >
+                or
+                <a
+                  href="https://maps.app.goo.gl/StmPYKcxTXYui6kz9"
+                  target="_blank"
+                  >地獄蒸 緣間</a
+                >
+              </h4>
+              <p class="info">
+                吃完去
+                <a
+                  class="text_link"
+                  href="https://maps.app.goo.gl/E3a5LSVJWrYsTUNu9"
+                  target="_blank"
+                  >友永パン屋</a
+                >
+                買麵包，備案
+                <a
+                  class="text_link"
+                  href="https://maps.app.goo.gl/UW6dsmyrTA2mQEKR8"
+                  target="_blank"
+                  >一休の泪</a
+                >
+              </p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>別府地獄巡禮</h4>
+              <p class="info">
+                08:00-17:00 單一門票 ¥500/ 共通券 ¥2,400
+                <a
+                  class="text_link"
+                  href="https://www.beppu-jigoku.com/discount"
+                  target="_blank"
+                  >優惠券</a
+                >
+              </p>
+              <div class="accordion-item">
+                <div class="accordion-title">七大地獄</div>
+                <div class="accordion-content">
+                  <ul>
+                    <li>
+                      <a href="https://www.google.com/maps/search/?api=1&amp;query=大分県別府市+海地獄" target="_blank" rel="noopener" style="color: inherit; text-decoration: none">海地獄</a>：規模最大，鈷藍色泉池、赤池地獄、足湯、溫泉蛋、蒸布丁、極樂饅頭
+                    </li>
+                    <li>
+                      <a href="https://www.google.com/maps/search/?api=1&amp;query=大分県別府市+かまど地獄" target="_blank" rel="noopener" style="color: inherit; text-decoration: none">灶地獄</a>：囊括七大地獄特色的綜合設施，足湯、伴手禮、特色美食
+                    </li>
+                    <li>
+                      <a href="https://www.google.com/maps/search/?api=1&amp;query=大分県別府市+鬼石坊主地獄" target="_blank" rel="noopener" style="color: inherit; text-decoration: none">鬼石坊主地獄</a>：不斷冒泡的灰色泥漿，旁有鬼石之湯可以泡湯
+                    </li>
+                    <li><a href="https://www.google.com/maps/search/?api=1&amp;query=大分県別府市+鬼山地獄" target="_blank" rel="noopener" style="color: inherit; text-decoration: none">鬼山地獄</a>：利用天然溫泉的熱能飼養大量鱷魚</li>
+                    <li>
+                      <a href="https://www.google.com/maps/search/?api=1&amp;query=大分県別府市+白池地獄" target="_blank" rel="noopener" style="color: inherit; text-decoration: none">白池地獄</a>：溫泉湧出時原本是透明的，隨著溫度與壓力下降，逐漸呈現淡淡的青白色，園內設有熱帶魚館
+                    </li>
+                    <li>
+                      <a href="https://www.google.com/maps/search/?api=1&amp;query=大分県別府市+血の池地獄" target="_blank" rel="noopener" style="color: inherit; text-decoration: none">血池地獄</a>：具代表性的地獄景觀，因富含氧化鐵而呈現鮮豔的紅色
+                    </li>
+                    <li>
+                      <a href="https://www.google.com/maps/search/?api=1&amp;query=大分県別府市+龍巻地獄" target="_blank" rel="noopener" style="color: inherit; text-decoration: none">龍卷地獄</a>：天然間歇泉，定期向上噴發高溫熱水及蒸氣，約30-40分鐘一次
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">甜甜</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/SuANntJmjYiG8r3X7"
+                  target="_blank"
+                  >岡本屋賣店</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a href="https://maps.app.goo.gl/V35WoA7opdN1pUTj7" target="_blank">湯煙展望台</a>
+                </h4>
+              <p class="info">日本夜景遺產，湯煙點燈：19:00-21:00</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">晚餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/pAti1jHMgWPhgszn9"
+                  target="_blank"
+                  >亀正くるくる寿司</a
+                >
+                or
+                <a
+                  href="https://maps.app.goo.gl/hCCfm9wWR1NDcKGA8"
+                  target="_blank"
+                  >Somuri Steak</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag hotel">宿</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/gWS36RRzCihyz5Jt5"
+                  target="_blank"
+                  >Amu</a
+                >
+              </h4>
+              <p class="info">
+                步行4分鐘的居酒屋：<a
+                  class="text_link"
+                  href="https://maps.app.goo.gl/j5H3gw748C7CMK117"
+                  target="_blank"
+                  >生一本 本店</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Day4 -->
+      <div class="day">
+        <div class="date">
+          <div class="text">
+            <p>DAY4 (Sat)</p>
+            <h3>1/2</h3>
+          </div>
+        </div>
+        <div class="schedule">
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <span class="time">07:00</span>出發
+                <a
+                  href="https://maps.app.goo.gl/FhQs3fWNpX1ZXvhH7"
+                  target="_blank"
+                  >九州自然動物園</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>叢林巴士 / 自駕野生動物園區</h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">午餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/VX9KXVV1VjpsxGsv7"
+                  target="_blank"
+                  >農家レストラン べべんこ</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/iN4LaMCxwfPtCNEs7"
+                  target="_blank"
+                >蓼原濕原</a>
+              </h4>
+              <p class="info">
+                <a
+                  class="text_link"
+                  href="img/tadewara-Snap02.jpg"
+                  data-img="img/tadewara-Snap02.jpg"
+                  >散步路線</a
+                >，旁邊 RESTHOUSE YAMAYAMI 遊客休息中心也可以吃飯<br />
+              </p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/97vmPk4ukyXQWdaf7"
+                  target="_blank"
+                  >阿蘇神社 / 門前町商店街</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/TL8aFSxeQTkzsy4r5"
+                  target="_blank"
+                  >道の駅 阿蘇</a
+                >
+              </h4>
+              <p class="info">在地農產品、鮮奶、限定販售牛奶起司布丁</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">晚餐</span>
+              <h4>
+                <a href="https://maps.app.goo.gl/rpq8mbxa2wh211gm9" target="_blank">買超市自煮</a>
+                </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag hotel">宿</span>
+              <h4>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Aso+Grand+View+Aso+Japan"
+                  target="_blank"
+                  >Aso Grand view</a
+                >
+              </h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Day5 -->
+      <div class="day">
+        <div class="date">
+          <div class="text">
+            <p>DAY5 (Sun)</p>
+            <h3>1/3</h3>
+          </div>
+        </div>
+        <div class="schedule">
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">午餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/t6yskBTaQSKJrpTAA"
+                  target="_blank"
+                  >あか牛丼専門店 ごとう屋</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/ZJWD15VF9jrFDLHu7"
+                  target="_blank"
+                >草千里之濱</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/jL1b26m8LBviCihs6"
+                  target="_blank"
+                >上色見熊野座神社</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/GuVBAGnsnN8bKnq29"
+                  target="_blank"
+                >白川水源</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/cu18n4SBKhjcf1jEA"
+                  target="_blank"
+                >mont-bell 南阿蘇店</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <span class="time">18:00</span>
+                <a
+                  href="https://maps.app.goo.gl/oXe9YAfjP8XcFdw97"
+                  target="_blank"
+                >Budget租車 熊本站前店還車</a>
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">晚餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/byHvQ4N1wtAYXwGo7"
+                  target="_blank"
+                  >博多もつ鍋前田屋</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag hotel">宿</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/LLRqJgswAKmWSQyF6"
+                  target="_blank"
+                  >Hotel Oriental Express Fukuoka</a
+                >
+              </h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Day6 -->
+      <div class="day">
+        <div class="date">
+          <div class="text">
+            <p>DAY6 (Mon)</p>
+            <h3>1/4</h3>
+          </div>
+        </div>
+        <div class="schedule">
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">早餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/7hpui1TMkg8UNWJY9"
+                  target="_blank"
+                  >Fuk Coffee</a
+                >
+                or
+                <a
+                  href="https://maps.app.goo.gl/6MzZMLufTmQUyhqQ9"
+                  target="_blank"
+                  >Bread, Espresso</a
+                >
+              </h4>
+              <p class="info">地鐵櫛田神社前</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">想吃</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/2tuRYyUdPuNznnS38"
+                  target="_blank"
+                  >だしいなり 海木</a
+                >
+              </h4>
+              <p class="info">地鐵渡辺通</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>藥院逛街</h4>
+              <div class="accordion-item">
+                <div class="accordion-title">選物店</div>
+                <div class="accordion-content">
+                  <ul>
+                    <li>B･B･B POTTERS：生活雜貨、餐具</li>
+                    <li>山響屋：老闆收藏各種可愛工藝選品</li>
+                    <li>NONE TOO SOON：APFR</li>
+                    <li>ALSO MOONSTAR：久留米百年鞋廠</li>
+                    <li>
+                      NEST：北歐復古家具、瑞典陶藝設計師 Lisa Larson
+                      獅子陶藝擺飾
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">午餐</span>
+              <h4>逛街看著辦吃</h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>天神逛街</h4>
+              <p class="info">
+                地下街、PARCO、ONE FUKUOKA BLDG、SOLARIA PLAZA、、Main、
+              </p>
+              <div class="accordion-item">
+                <div class="accordion-title">周邊獨立商店</div>
+                <div class="accordion-content">
+                  <ul>
+                    <li>nanamica</li>
+                    <li>HUMAN MADE</li>
+                    <li>Stussy</li>
+                    <li>Palace Skateboards</li>
+                    <li>BILLY'S ENT：日本球鞋選品店</li>
+                    <li>Uptown Deluxe：九州潮流鞋店</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <div class="accordion-title">ONE FUKUOKA•樓層</div>
+                <div class="accordion-content">
+                  <ul>
+                    <li>
+                      2F：NIKE、LINC ORIGNAL MAKERS復古職人香氛(997)、MoMA
+                      Design Store
+                    </li>
+                    <li>
+                      3F：SOUVENIRSa潮流選品店、中川政七商店、SPIRAL GARDEN、
+                    </li>
+                    <li>4F：戶外用品KEEN、Snowpeak</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <div class="accordion-title">天神地下街必吃</div>
+                <div class="accordion-content">
+                  <ul>
+                    <li>伊都きんぐ：草莓生銅鑼燒、甘王草莓奶昔</li>
+                    <li>RINGO：吃得到蘋果的蘋果派搭配卡士達醬</li>
+                    <li>芋屋金次郎：好吃地瓜條</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">晚餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/mAQDJzDawMjQWKyv5"
+                  target="_blank"
+                  >麺や兼虎</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag hotel">宿</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/LLRqJgswAKmWSQyF6"
+                  target="_blank"
+                  >Hotel Oriental Express Fukuoka</a
+                >
+              </h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Day7 -->
+      <div class="day">
+        <div class="date">
+          <div class="text">
+            <p>DAY7 (Tue)</p>
+            <h3>1/5</h3>
+          </div>
+        </div>
+        <div class="schedule">
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <span class="tag">早餐</span>
+              <h4>
+                <a
+                  href="https://maps.app.goo.gl/EkZs8bnTCsrbhuRXA"
+                  target="_blank"
+                  >&LOCALS</a
+                >
+              </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <a href="https://maps.app.goo.gl/HoHxPbiqCKqGkP7RA" target="_blank">大濠公園 / 福岡市美術館</a>
+                </h4>
+                <p class="info">1994 草間彌生第一件戶外雕塑品 南瓜</p>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                隨意活動，進行一些遺珠之憾
+                </h4>
+            </div>
+          </div>
+          <div class="item">
+            <img src="img/star.svg" alt="" />
+            <div class="text">
+              <h4>
+                <span class="time">15:35 / 18:05</span> 前抵達福岡機場
+              </h4>
+              <p class="info"><a class="text_link" href="https://youtu.be/AiAzC2_2tLE?si=IzTpKz9Q5ELmC5hp" target="_blank">退稅教學</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom_link">
+      <a class="btn_left" href="#" data-img="img/subway01.png">
+        <img src="img/map.svg" alt="" />
+        福岡地鐵圖</a
+      >
+    </div>
+
+    <a class="to_top" href="">
+      <img src="img/airplane.svg" alt="" />
+    </a>
+
+    <dialog id="airport-guide" aria-labelledby="guide-title">
+      <form method="dialog">
+        <button type="submit" aria-label="關閉">&times;</button>
+      </form>
+      <h3 id="guide-title">機場交通指南</h3>
+      <div class="content">
+        <h5><span>博多車站</span></h5>
+        <ul>
+          <li>計程車：入境後往右找到A3出口，出去往左走</li>
+          <li>
+            機場巴士：依照「市內バス」指標到6、7號月台，可刷IC卡，博多站筑紫口下車
+          </li>
+          <li>地鐵：搭接駁巴士到國內線轉乘，感覺很麻煩</li>
+        </ul>
+        <h5><span>Lalaport</span></h5>
+        <p>依照「市內バス」指標到8號月台</p>
+      </div>
+      <p></p>
+    </dialog>
+
+    <!-- modal -->
+    <div class="modal">
+      <span class="modal_close">&times;</span>
+      <img class="modal_img" src="" alt="" />
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+      const flightButtons = document.querySelectorAll(".flight-tabs button");
+      flightButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          flightButtons.forEach((tab) => {
+            const selected = tab === button;
+            tab.setAttribute("aria-pressed", String(selected));
+            document.getElementById(tab.getAttribute("aria-controls")).hidden =
+              !selected;
+          });
+        });
+      });
+
+      $(".accordion-title").on("click", function () {
+        const $item = $(this).closest(".accordion-item");
+
+        $item.toggleClass("active");
+      });
+
+      const guide = document.getElementById("airport-guide");
+      document
+        .querySelector(".airport-guide")
+        .addEventListener("click", () => guide.showModal());
+      guide.addEventListener("click", (event) => {
+        if (event.target !== guide) return;
+        const rect = guide.getBoundingClientRect();
+        if (
+          event.clientX < rect.left ||
+          event.clientX > rect.right ||
+          event.clientY < rect.top ||
+          event.clientY > rect.bottom
+        ) {
+          guide.close();
+        }
+      });
+
+      // 點選圖片連結 → 開啟對應圖片
+      $("a[data-img]").on("click", function (e) {
+        e.preventDefault();
+        const src = $(this).data("img");
+        $(".modal_img").attr("src", src);
+        $(".modal").addClass("show");
+      });
+
+      // 點選叉叉 或 點背景遮罩 → 關閉
+      $(".modal_close, .modal").on("click", function (e) {
+        if (e.target === this) {
+          $(".modal").removeClass("show");
+        }
+      });
+
+      // 往下滑一點才顯示回到頂部按鈕
+      $(window).on("scroll", function () {
+        $(".to_top").toggleClass("show", $(this).scrollTop() > 300);
+      });
+
+      // 點擊平滑捲動到最上面
+      $(".to_top").on("click", function (e) {
+        e.preventDefault();
+        $("html, body").animate({ scrollTop: 0 }, 500);
+      });
+    </script>
+  </body>
+</html>
